@@ -2,7 +2,7 @@
 
 Simple typewriter effect for Blender text objects. One slider controls everything.
 
-![Screenshot](screenshot)
+![Image Loading...](https://github.com/ZachRodgers/blender-typewriter/blob/main/screenshot.png)
 
 ## What it does
 Reveals text character by character, works multi-line, optional cursor carret, and fully keyframable.
